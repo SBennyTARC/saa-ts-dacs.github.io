@@ -1,4 +1,4 @@
 [submodule "dacs"]
 	path = dacs
-	url = https://github.com/SBennyTARC/dacs.git
+	url = https://github.com/SBennyTARC/dacs
 	branch = examples-formatting
