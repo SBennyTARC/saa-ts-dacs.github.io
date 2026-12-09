@@ -2,6 +2,30 @@ ul.chapter-parts {
 	margin-left: 20px;
 }
 
+.dacs-example {
+}
+
+.dacs-example1 {
+    background-color: #d4d4d4;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 3px solid blue; 
+    font-size: .9em;
+}
+
+.dacs-example2 {
+    margin: 2em 1em 2em 0;
+    padding-left: 1em;
+    padding-right: 1em;
+    border-left: 0.25em solid #0092ca;
+    font-size: .9em;
+}
+
+.dacs-example1 cite, .dacs-example2 cite {
+    font-style: normal;
+    font-size: .9em;
+}
+
 @media only screen and (min-width: 1281px) {
 	#main {
 		max-width: 1600px;
