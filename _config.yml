@@ -24,8 +24,9 @@ description: >- # this means to ignore newlines until "baseurl:"
   to all material types. It is the U.S. implementation of international standards (i.e., 
   ISAD[G] and ISAAR[CPF]) for the description of archival materials and their creators.
 #baseurl: "/static/dacs" # the subpath of your site, e.g. /blog
-baseurl: ""
-url: "https://saa-ts-dacs.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/saa-ts-dacs.github.io/"
+#url: "https://saa-ts-dacs.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://sbennytarc.github.io"
 twitter:
   username: ts_dacs
 github_username:  ts_dacs
